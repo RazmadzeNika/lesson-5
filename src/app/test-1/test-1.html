@@ -1,0 +1,8 @@
+<div class="counter-container">
+  <h2>Counter: {{counterService.count$|async}}</h2>
+  <div>
+    <button (click)="counterService.decrement()">-</button>
+    <button (click)="counterService.increment()">+</button>
+    <button (click)="counterService.set(0)">Reset</button>
+  </div>
+</div>
